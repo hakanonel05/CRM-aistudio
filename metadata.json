@@ -1,0 +1,8 @@
+{
+  "name": "E1 CRM - Profesyonel Müşteri İlişkileri Yönetimi",
+  "description": "Müşteri takibi, satış boru hattı (kanban), aktivite günlüğü ve veri analitiği özelliklerine sahip kapsamlı bir CRM platformu.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
